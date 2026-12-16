@@ -10,8 +10,10 @@ FEEDS = [
 ]
 PATTERN = re.compile(
     r"\btrump\b.*\b(dies|died|dead|death|passes away|has died)\b"
-    r"|\bdeath of (president |donald )?trump\b",
+    r"|\bdeath of (president |donald )?trump\b"
+    r"|\bplotted terror attacks\b.*\bjailed\b",
     re.I,
+)
 )
 
 hits = 0
@@ -24,7 +26,7 @@ for url in FEEDS:
             break  # count each outlet once
 
 # Require 2+ outlets to avoid false alarms from a single odd headline
-if True:
+if hits >= 1:
     requests.post(
         f"https://ntfy.sh/{TOPIC}",
         data="No one mourns the wicked. Tap to play.",

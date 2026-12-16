@@ -26,7 +26,7 @@ for url in FEEDS:
             break  # count each outlet once
 
 # Require 2+ outlets to avoid false alarms from a single odd headline
-if hits >= 1:
+if hits >= 2:
     requests.post(
         f"https://ntfy.sh/{TOPIC}",
         data="No one mourns the wicked. Tap to play.",

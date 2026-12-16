@@ -18,7 +18,9 @@ PATTERN = re.compile(
 hits = 0
 for url in FEEDS:
     feed = feedparser.parse(url)
+    print("FEED:", url, "-", len(feed.entries), "headlines")
     for e in feed.entries:
+        print("   ", e.title)
         pub = calendar.timegm(e.published_parsed) if e.get("published_parsed") else 0
         if time.time() - pub < WINDOW and PATTERN.search(e.title):
             hits += 1

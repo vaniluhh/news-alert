@@ -1,7 +1,7 @@
 import re, time, calendar, requests, feedparser
 
-TOPIC = "TheWickedOneDied"
-SONG_URL = "https://open.spotify.com/track/0br9vcQnqeqp9PKCGsrxAF?"
+TOPIC = "PUT-YOUR-NTFY-TOPIC-NAME-HERE"
+SONG_URL = "https://open.spotify.com/track/0br9vcQnqeqp9PKCGsrxAF"
 WINDOW = 10 * 60  # only look at headlines from the last 10 min
 FEEDS = [
     "http://feeds.bbci.co.uk/news/world/rss.xml",
@@ -27,6 +27,6 @@ for url in FEEDS:
 if True:
     requests.post(
         f"https://ntfy.sh/{TOPIC}",
-        data="Breaking news confirmed by multiple outlets. Tap to play.",
-        headers={"Title": "🎺 It happened", "Priority": "urgent", "Click": SONG_URL},
+        data="No one mourns the wicked. Tap to play.",
+        headers={"Title": "No One Mourns the Wicked", "Priority": "urgent", "Click": SONG_URL},
     )

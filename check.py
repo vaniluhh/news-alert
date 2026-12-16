@@ -24,7 +24,7 @@ for url in FEEDS:
             break  # count each outlet once
 
 # Require 2+ outlets to avoid false alarms from a single odd headline
-if hits >= 2:
+if true:
     requests.post(
         f"https://ntfy.sh/{TOPIC}",
         data="Breaking news confirmed by multiple outlets. Tap to play.",

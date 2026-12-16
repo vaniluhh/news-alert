@@ -14,7 +14,6 @@ PATTERN = re.compile(
     r"|\bplotted terror attacks\b.*\bjailed\b",
     re.I,
 )
-)
 
 hits = 0
 for url in FEEDS:

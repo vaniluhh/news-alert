@@ -10,8 +10,7 @@ FEEDS = [
 ]
 PATTERN = re.compile(
     r"\btrump\b.*\b(dies|died|dead|death|passes away|has died)\b"
-    r"|\bdeath of (president |donald )?trump\b"
-    r"|\bplotted terror attacks\b.*\bjailed\b",
+    r"|\bdeath of (president |donald )?trump\b",
     re.I,
 )
 

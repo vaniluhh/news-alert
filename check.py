@@ -1,6 +1,6 @@
 import re, time, calendar, requests, feedparser
 
-TOPIC = "PUT-YOUR-NTFY-TOPIC-NAME-HERE"
+TOPIC = "TheWickedOneDied"
 SONG_URL = "https://open.spotify.com/track/0br9vcQnqeqp9PKCGsrxAF"
 WINDOW = 10 * 60  # only look at headlines from the last 10 min
 FEEDS = [
